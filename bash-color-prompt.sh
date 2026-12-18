@@ -199,8 +199,11 @@ bcp_duration() {
 bcp_shlvl() {
     local color="${1:-magenta}"
     local prefix="${2:-}"
+    local suffix="${3:-}"
+    local end_sep="${4:-}"
     if [[ "${SHLVL:-1}" -gt 1 ]]; then
-        bcp_append "${prefix}${SHLVL}" "$color"
+        bcp_append "${prefix}${SHLVL}${suffix}" "$color"
+        bcp_append "${end_sep}"
     fi
 }
 
