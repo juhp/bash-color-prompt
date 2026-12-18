@@ -16,8 +16,7 @@ bcp_layout() {
     bcp_append "\t \D{%b %-d (%a)}\n" "dim;reverse"
 
     # SHLVL
-    bcp_shlvl "bgmagenta" "^"
-    bcp_append " "
+    bcp_shlvl "bgmagenta" "^" "" " "
 
     # hexagon
     bcp_container
